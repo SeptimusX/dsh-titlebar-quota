@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Title bar quotas",
+    "description": "Shows DeepSeek and Apikey.fan balances plus Kimi's 5h-xx% / Month-xx% remaining percentages in the Windows desktop title bar. Missing or expired credentials appear inline; values refresh automatically every 60 seconds."
+  }
+}

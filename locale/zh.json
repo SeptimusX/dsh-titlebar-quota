@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "标题栏额度",
+    "description": "在 Windows 桌面标题栏显示 DeepSeek 余额、Apikey.fan 余额和 Kimi 的 5h-xx% / Month-xx% 剩余百分比。凭证未配置或失效时直接显示状态；每 60 秒自动刷新。"
+  }
+}

@@ -1,0 +1,3 @@
+- insert:
+    - id: titlebar-quota
+      name: '@local/dsh-titlebar-quota'
